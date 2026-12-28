@@ -1,0 +1,9 @@
+{
+ "verdict": "fail",
+ "reason": "accuracy not above chance",
+ "metric": "accuracy (synthetic Sort-of-CLEVR, 200 questions)",
+ "value": 0.29,
+ "chance": 0.35,
+ "notes": "InstructBLIP Vicuna 7B (Dai et al. 2023); weights Salesforce/instructblip-vicuna-7b; shape 0.440, relation 0.140; parsable replies 200/200; peak VRAM 14.8 GiB; seed 777",
+ "seed": 777
+}

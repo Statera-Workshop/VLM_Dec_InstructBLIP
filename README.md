@@ -57,3 +57,18 @@ EOF
 
 Code of this repository: MIT (see LICENSE). Pretrained weights, datasets and third-party code that the scripts
 download keep their own licences; check them before redistribution or commercial use.
+
+<!-- phase4-recheck:begin -->
+## Second check with another question set (PAI-SG Phase 4)
+
+The same public weights were tested again, on 200 synthetic Sort-of-CLEVR questions (object shape, colour of the closest
+object). This does not replace the first-pass verdict above; the questions and the prompt format differ.
+
+| Verdict | Metric | Value | Chance |
+| --- | --- | --- | --- |
+| **fail** | accuracy (synthetic Sort-of-CLEVR, 200 questions) | **0.29** | 0.35 |
+
+The answers were strongly biased (almost always 'circle' and 'red'), so the input was checked separately: on 200 yes / no questions about colours in the same images the model was right in 85 % (chance 50 %). It sees the image but fails on shapes and on the closest object.
+
+Details: `results/phase4_recheck.json`.
+<!-- phase4-recheck:end -->
